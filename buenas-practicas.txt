@@ -1,0 +1,5 @@
+ 3 prácticas básicas de seguridad digital : 
+
+Proteger contraseñas.
+No compartir credenciales.
+Mantener software actualizado.
